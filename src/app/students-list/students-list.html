@@ -1,0 +1,8 @@
+<h2>Liste des étudiants</h2>
+<ul>
+  <li *ngFor="let s of students()">
+    <a [routerLink]="['/student', s.id]">
+      {{ s.name }} - {{ s.age | ageFormat }}
+    </a>
+  </li>
+</ul>

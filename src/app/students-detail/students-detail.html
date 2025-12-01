@@ -1,0 +1,9 @@
+<h2>Détail de l'étudiant</h2>
+
+<div *ngIf="student()">
+  <p><strong>Nom :</strong> {{ student()?.name }}</p>
+  <p><strong>Âge :</strong> {{ student()?.age | ageFormat }}</p>
+  <p><strong>Niveau scolaire :</strong> {{ student()?.grade }}</p>
+</div>
+
+<button [routerLink]="['/']">Retour</button>
